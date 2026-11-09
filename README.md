@@ -17,7 +17,7 @@ python3 --version
 
 ### Clone repo
 ```
-git clone https://github.com/University-of-CA-Santa-Barbara-IEA-Lab/IEA_Plugin.git
+git clone https://github.com/University-of-CA-Santa-Barbara-IEA-Lab/IEA_Plugin_Agent.git
 $ cd IEA_Plugin
 ```
 
