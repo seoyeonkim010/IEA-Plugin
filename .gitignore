@@ -21,3 +21,7 @@ node_modules/
 # OS-specific files
 .DS_Store
 Thumbs.db
+
+# Local runtime and virtual environment
+.langgraph_api/
+.venv/

@@ -18,3 +18,6 @@ class OverallState(TypedDict):
     workflow: List[str]
     output_message: str
     answer: str
+    next: str
+    input_type: str
+    examples: List[dict]

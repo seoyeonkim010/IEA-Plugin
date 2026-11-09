@@ -5,7 +5,7 @@ from langchain_core.exceptions import OutputParserException
 
 class LLMManager:
     def __init__(self):
-        self.llm = ChatOpenAI(model="o3-mini", temperature=1)
+        self.llm = ChatOpenAI(model="o3-mini")
 
     async def invoke(self, prompt: ChatPromptTemplate, **kwargs) -> AIMessage:
         """

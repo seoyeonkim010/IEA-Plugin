@@ -35,7 +35,7 @@ PS> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
 PS> your-env-name\scripts\activate
 PS> pip install -r requirements.txt
 ```
-
+git
 ### Set OpenAI API key
 * If you don't have an OpenAI API key, you can sign up [here](https://openai.com/index/openai-api/).
 *  Set `OPENAI_API_KEY` in your environment 
